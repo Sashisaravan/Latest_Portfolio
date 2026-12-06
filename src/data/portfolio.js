@@ -11,8 +11,8 @@ export const profile = {
   location: 'Tamil Nadu, India',
   company: 'Chillsoft.io',
   companyRole: 'Member Technical Staff',
-  resume: `${base}Sashi_Saravan_SV_Resume.pdf`,
-  resumeName: 'Sashi_Saravan_SV_Resume.pdf',
+  resume: `${base}SASHI_SARAVAN_SV_RESUME.pdf`,
+  resumeName: 'SASHI_SARAVAN_SV_RESUME.pdf',
   // Put your portrait in /public (e.g. photo.jpg) and set: `${base}photo.jpg`
   photo: `${base}Sashi_Img.png`,
 };

@@ -100,7 +100,6 @@ Open `http://localhost:5173` in your browser.
 portfolio/
 │
 ├── public/
-│   ├── Sashi_Saravan_SV_Resume.pdf
 │   ├── favicon/
 │   └── images/
 │
