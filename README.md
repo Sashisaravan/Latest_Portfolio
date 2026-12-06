@@ -189,3 +189,4 @@ useState('light');
 
 Use `'dark'` to enable dark mode by default.
 
+<img width="956" height="403" alt="image" src="https://github.com/user-attachments/assets/6758dc62-2e35-4fc8-999e-bf9de4e9ba3e" />
