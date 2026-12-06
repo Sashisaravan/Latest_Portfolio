@@ -68,10 +68,10 @@ export default function Hero() {
   <div className="mini t">
     <b>3 years</b>Product engineering
   </div>
-  <div className="mini">
+  {/* <div className="mini">
     <b>{profile.company}</b>
     {profile.companyRole}
-  </div>
+  </div> */}
 </div>
       </div>
     </header>
