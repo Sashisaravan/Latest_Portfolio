@@ -6,7 +6,6 @@
 
 Building scalable, responsive, and user-focused web applications.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Portfolio-B46024?style=for-the-badge&logo=vercel&logoColor=white)](https://your-site.vercel.app)
 [![Resume](https://img.shields.io/badge/Resume-Download-20232A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](public/Sashi_Saravan_SV_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sashisaravan2000@gmail.com)
 
@@ -164,15 +163,6 @@ Update your:
 - Projects and achievements
 - Education and certifications
 - Social media links
-
-### Update Profile Image
-
-1. Add your image inside the `public/` directory.
-2. Update the photo property in `src/data/portfolio.js`.
-
-```js
-photo: `${base}Sashi_Img.jpg`,
-```
 
 ### Customize Theme Colors
 
