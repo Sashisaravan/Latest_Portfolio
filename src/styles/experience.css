@@ -1,0 +1,81 @@
+.tl {
+    position: relative;
+    padding-left: 32px
+}
+
+.rail {
+    position: absolute;
+    left: -1px;
+    top: 6px;
+    bottom: 6px;
+    width: 2px;
+    background: var(--line)
+}
+
+#fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 0;
+    background: var(--accent)
+}
+
+#dot {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 12px;
+    height: 12px;
+    margin: -6px 0 0 -6px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 22%, transparent)
+}
+
+.job {
+    position: relative;
+    margin-bottom: 34px;
+    opacity: .5;
+    transition: opacity .35s
+}
+
+.job.active {
+    opacity: 1
+}
+
+.job::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: -1px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--line);
+    transition: background-color .3s, border-color .3s
+}
+
+.job.passed::before {
+    background: var(--accent);
+    border-color: var(--accent)
+}
+
+.job h3 {
+    font-size: 20px
+}
+
+.job .m {
+    color: var(--mute);
+    font-size: 14px;
+    margin: 4px 0 12px
+}
+
+.job ul {
+    margin: 0;
+    padding-left: 18px;
+    display: grid;
+    gap: 7px;
+    font-size: 15.5px
+}

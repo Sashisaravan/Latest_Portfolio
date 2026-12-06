@@ -1,0 +1,6 @@
+#cur{position:fixed;top:0;left:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--accent);pointer-events:none;z-index:100;opacity:0;transition:opacity .25s,width .2s,height .2s,margin .2s,background-color .2s;will-change:transform}
+#cur.on{opacity:.9}
+#cur.hov{width:36px;height:36px;margin:-18px 0 0 -18px;opacity:.22}
+@media (hover:none),(pointer:coarse){
+  #cur{display:none}
+}

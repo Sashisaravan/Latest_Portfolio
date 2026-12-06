@@ -1,0 +1,2 @@
+.cert{margin:14px 0 0;display:grid;gap:8px;padding:0;list-style:none}
+.cert li{padding:11px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:15px;color:var(--mute)}

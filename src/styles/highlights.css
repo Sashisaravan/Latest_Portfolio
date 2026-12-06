@@ -1,0 +1,5 @@
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card .big{font:700 28px var(--h);color:var(--accent-t);margin-bottom:6px}
+@media (max-width:820px){
+  .grid,.proj,.edu{grid-template-columns:1fr}
+}
