@@ -199,35 +199,3 @@ useState('light');
 
 Use `'dark'` to enable dark mode by default.
 
-### Update Resume
-
-Replace the existing PDF file:
-
-```text
-public/Sashi_Saravan_SV_Resume.pdf
-```
-
-Keep the same filename to maintain existing download links.
-
-## Deployment
-
-The project generates a static production build that can be deployed to platforms such as:
-
-- **Vercel** – Recommended for simple deployment and automatic GitHub integration.
-- **Netlify** – Deploy through GitHub or direct build uploads.
-- **GitHub Pages** – Host the production build using GitHub Pages.
-
-### Production Build
-
-```bash
-npm run build
-```
-
-The optimized production files will be available in the `dist/` directory.
-
-### Deployment Configuration
-
-| Setting | Value |
-|---|---|
-| Framework | Vite |
-| Build
