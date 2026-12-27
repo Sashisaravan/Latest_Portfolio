@@ -1,8 +1,8 @@
 import { projects } from '../data/portfolio';
 import SectionHeading from './SectionHeading';
-import { DocIcon, LayoutIcon } from './Icons';
+import { DocIcon, LayoutIcon, BotIcon } from './Icons';
 
-const icons = { doc: DocIcon, layout: LayoutIcon };
+const icons = { doc: DocIcon, layout: LayoutIcon, bot: BotIcon };
 
 export default function Projects() {
   return (
@@ -15,7 +15,7 @@ export default function Projects() {
             return (
               <div className="card" key={p.title}>
                 <div className="pi">
-                  <Icon />
+                  {Icon && <Icon />}
                 </div>
                 <h3>{p.title}</h3>
                 <p>{p.text}</p>
