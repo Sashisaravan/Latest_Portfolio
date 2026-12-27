@@ -62,17 +62,24 @@ export const highlights = [
   },
 ];
 
+
 export const projects = [
+  {
+    icon: 'bot',
+    title: 'SARGEN - Personal AI Assistant',
+    text: 'A full-stack AI assistant powered by OpenRouter and Qwen 3.8 (27B), featuring AI tool calling, JWT authentication, guest access, persistent chat history and voice input.',
+    tags: ['React.js', 'Python', 'FastAPI', 'SQLite', 'OpenRouter', 'Qwen'],
+  },
   {
     icon: 'doc',
     title: 'AI Job Description Builder',
-    text: 'An AI-powered app that uses the Groq API to generate ATS-friendly job descriptions, with customizable templates, live previews and PDF/Word export.',
+    text: 'An AI-powered application that integrates the Groq API to generate ATS-friendly job descriptions with customizable templates, live previews and PDF/Word export.',
     tags: ['React.js', 'Node.js', 'Groq API'],
   },
   {
     icon: 'layout',
     title: 'Personal Portfolio',
-    text: 'A responsive portfolio covering my experience and projects, built from reusable components with a modern UI.',
+    text: 'A responsive portfolio showcasing my professional experience, technical skills and projects through reusable components and modern UI design.',
     tags: ['React.js', 'JavaScript', 'Material UI', 'CSS'],
   },
 ];
